@@ -7,7 +7,16 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "pull": "git pull origin main",
+    "push": "git push origin main",
+    "build": "echo \"Build completed\"",
+    "docker:build": "docker build -t csecicd .",
+    "docker:run": "docker run -p 3000:3000 csecicd",
+    "compose:up": "docker-compose up",
+    "compose:down": "docker-compose down"
   },
   "dependencies": {
     "express": "^5.2.1"
